@@ -1,0 +1,6 @@
+{
+  "name": "VEGAS.AI Markets",
+  "description": "An ultra Vegas-styled holographic AI market prediction platform and ML blog. Track LLM pricing, receive real-time alerts, analyze AI stock portfolios, import Google Sheets, and chat with a holographic AI advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

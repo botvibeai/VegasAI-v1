@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .text-shadow-neon {
+    text-shadow: 0 0 5px rgba(0, 243, 255, 0.4), 0 0 10px rgba(0, 243, 255, 0.8);
+  }
+  .text-shadow-pink {
+    text-shadow: 0 0 5px rgba(255, 0, 255, 0.4), 0 0 10px rgba(255, 0, 255, 0.8);
+  }
+  .text-shadow-green {
+    text-shadow: 0 0 5px rgba(0, 255, 0, 0.4), 0 0 10px rgba(0, 255, 0, 0.8);
+  }
+}
+
+/* Bento card special themes mapping the provided design templates */
+.bento-card-cyan {
+  border: 1px solid rgba(0, 243, 255, 0.25);
+  background-color: #080812;
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.bento-card-cyan:hover {
+  border-color: rgba(0, 243, 255, 0.55);
+  box-shadow: 0 0 20px rgba(0, 243, 255, 0.15), inset 0 0 10px rgba(0, 243, 255, 0.05);
+}
+
+.bento-card-magenta {
+  border: 1px solid rgba(255, 0, 255, 0.25);
+  background-color: #05050a;
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.bento-card-magenta:hover {
+  border-color: rgba(255, 0, 255, 0.55);
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.15), inset 0 0 10px rgba(255, 0, 255, 0.05);
+}
+
+.bento-card-green {
+  border: 1px solid rgba(0, 255, 0, 0.25);
+  background-color: #050a05;
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.bento-card-green:hover {
+  border-color: rgba(0, 255, 0, 0.55);
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.15), inset 0 0 10px rgba(0, 255, 0, 0.05);
+}
+
+.bento-card-neutral {
+  border: 1px solid #1f2937; /* gray-800 */
+  background-color: #08080f;
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.bento-card-neutral:hover {
+  border-color: #4b5563; /* gray-600 */
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.06);
+}
+
+/* Cyber holographic components and animations */
+@keyframes hologramWave {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+@keyframes scannerLaser {
+  0% { transform: translateY(-100%); }
+  50% { transform: translateY(100%); }
+  100% { transform: translateY(-100%); }
+}
+
+.bg-scanlines {
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%, 
+    rgba(0, 0, 0, 0.35) 50%
+  ), linear-gradient(
+    90deg, 
+    rgba(255, 0, 255, 0.04), 
+    rgba(0, 255, 0, 0.02), 
+    rgba(0, 243, 255, 0.04)
+  );
+  background-size: 100% 4px, 6px 100%;
+}
+
+.hologram-grid {
+  background-image: 
+    linear-gradient(rgba(0, 243, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 243, 255, 0.03) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.animate-spin-slow {
+  animation: spin 30s linear infinite;
+}
+
+/* Custom glow borders from layout spec */
+.shadow-neon-pink {
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.3), inset 0 0 15px rgba(255, 0, 255, 0.1);
+}
+
+.shadow-neon-cyan {
+  box-shadow: 0 0 15px rgba(0, 243, 255, 0.3), inset 0 0 15px rgba(0, 243, 255, 0.1);
+}
+
+/* Custom fine-styled scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #020204;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff00ff;
+}
+
